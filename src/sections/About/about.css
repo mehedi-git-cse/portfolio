@@ -1,0 +1,27 @@
+/* About section styles */
+
+.about-section {
+  background: var(--color-bg-alt);
+  padding: 3rem 1rem;
+  border-radius: 12px;
+  max-width: 700px;
+  margin: 2rem auto;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+}
+.about-section h2 {
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+}
+.about-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+.about-list li {
+  background: var(--color-primary-light);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 500;
+}

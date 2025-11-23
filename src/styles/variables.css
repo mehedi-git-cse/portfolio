@@ -1,0 +1,12 @@
+/* CSS Variables */
+
+:root {
+  --color-bg: #f7f9fb;
+  --color-bg-alt: #fff;
+  --color-text: #222;
+  --color-primary: #2b7cff;
+  --color-primary-light: #e3f0ff;
+  --color-primary-dark: #1a4fa3;
+  --color-link: #2b7cff;
+  --color-border: #dbeafe;
+}

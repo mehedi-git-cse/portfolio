@@ -1,0 +1,39 @@
+@import url('./variables.css');
+
+/* Global styles */
+
+:root {
+  font-size: 16px;
+  font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  min-height: 100vh;
+}
+
+main {
+  min-height: 60vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Segoe UI Semibold', 'Roboto', 'Arial', sans-serif;
+  color: var(--color-primary);
+}
+
+a {
+  color: var(--color-link);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+* {
+  box-sizing: border-box;
+}
