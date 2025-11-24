@@ -26,21 +26,21 @@ const About = () => {
     loadData();
   }, []);
 
-  const renderCompanies = () => {
-  const list = [];
+  const renderCompanies = () => { 
+    const list = [];
 
-  for (const company of companies) {
-    list.push(
-      <li key={company.id} className="company-item">
-        <strong>{company.name}</strong><br />
-        {company.country} • {company.industry}<br />
-        CEO: {company.ceoName}
-      </li>
-    );
-  }
+    for (const company of companies) {
+      list.push(
+        <li key={company.id} className="company-item">
+          <strong>{company.name}</strong><br />
+          {company.country} • {company.industry}<br />
+          CEO: {company.ceoName}
+        </li>
+      );
+    }
 
-  return list;
-};
+    return list;
+  };
 
 
   return (
