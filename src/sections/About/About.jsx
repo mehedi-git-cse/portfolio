@@ -26,6 +26,23 @@ const About = () => {
     loadData();
   }, []);
 
+  const renderCompanies = () => {
+  const list = [];
+
+  for (const company of companies) {
+    list.push(
+      <li key={company.id} className="company-item">
+        <strong>{company.name}</strong><br />
+        {company.country} • {company.industry}<br />
+        CEO: {company.ceoName}
+      </li>
+    );
+  }
+
+  return list;
+};
+
+
   return (
     <section className="about-section">
       <h2>About Me</h2>
@@ -53,13 +70,7 @@ const About = () => {
           <p>Loading...</p>
         ) : (
           <ul className="company-list">
-            {companies.map((company) => (
-              <li key={company.id} className="company-item">
-                <strong>{company.name}</strong><br />
-                {company.country} • {company.industry}<br />
-                CEO: {company.ceoName}
-              </li>
-            ))}
+            {renderCompanies()}
           </ul>
         )}
       </div>
